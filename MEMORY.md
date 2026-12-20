@@ -5,7 +5,7 @@
 - **项目**：近月少女的礼仪系列（用户命名“近月少女的礼仪1-3”）汉化工程，简体中文重译。
 - **覆盖作品**：《少女理论及其之后的周边》（`SONOGO01`）、《近月少女的礼仪2.1》（`TSUKI021`）、《近月少女的礼仪2.2》（`TSUKI022`）。
 - **本地路径**：`/Users/wqin/workplace/tsukiniyorisou-zh_localization`
-- **远端**：`origin` = `git@github.com:OthinusG/tsukiniyorisou-zh_localization.git`（公开仓库，默认分支 `main`；初始化前经 GitHub API 确认是空仓库、无任何 ref/commit）。首条基线提交 `96f910ed8b03a3eae952e26fce8935e122d2d1dd`（28 个文件）已推送，远端 HEAD 与树内容和本地一致。本环境访问 GitHub HTTPS 超时，SSH 方式可用，因此 origin 使用 SSH。
+- **远端**：`origin` = `git@github.com:OthinusG/tsukiniyorisou-zh_localization.git`（公开仓库，默认分支 `main`；初始化前经 GitHub API 确认是空仓库、无任何 ref/commit）。首条基线提交 `96f910ed8b03a3eae952e26fce8935e122d2d1dd`（28 个文件）已推送，远端树与本地一致；后续提交正常同步。本环境访问 GitHub HTTPS 超时，SSH 方式可用，因此 origin 使用 SSH。
 - **初始化日期**：2026-12-20
 - **当前状态**：工程初始化完成，基线已验证（29,518 条）并推送至远端；翻译尚未开始，首个试点任务 `TSUKI021-S014` 待执行。
 
@@ -48,4 +48,4 @@
 ## 更新记录
 
 - 2026-12-20：完成基线盘点、输入哈希、一致性校验、任务索引（222 任务 / 29,518 条）、文档与脚本；选定试点 `TSUKI021-S014`；初始化 Git 仓库与远端 `origin`。
-- 2026-12-20：完成远端推送与校验（`origin/main` = 本地 `main` = `96f910e`，28 个文件与本地一致，无 `tmp/` 或缓存）；同步勾选 `P0-06` 并更新修改索引 INIT-005/INIT-006。
+- 2026-12-20：完成远端推送与校验（基线提交 `96f910e` 推送后 `origin/main` 与本地 `main` 一致，28 个文件与本地一致，无 `tmp/` 或缓存）；同步勾选 `P0-06` 并更新修改索引 INIT-005/INIT-006。

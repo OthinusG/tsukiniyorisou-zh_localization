@@ -13,13 +13,13 @@
 | INIT-003 | 2026-12-20 | 任务分解 | 生成确定性任务索引 `tsv/task_index.tsv` | `python3 scripts/build_task_index.py --check` → PASS；222 任务（正文 217 / 标题 3 / 选项 2） |
 | INIT-004 | 2026-12-20 | 工程文档与工具 | 建立入口文档、规范、计划、本索引及可复用脚本 | 文档链接、任务数、输入哈希复核见初始化终检；`python3 scripts/validate_corpus.py --check-all` → PASS（无提交任务，0 处失败） |
 | INIT-005 | 2026-12-20 | Git 初始化 | 初始化本地 `main`，配置 `origin` 为 SSH 远端并提交基线 | 基线提交 `96f910ed8b03a3eae952e26fce8935e122d2d1dd`（28 个文件）；`origin` 已配置并跟踪 `origin/main`；详见下方“Git 与远端验证” |
-| INIT-006 | 2026-12-20 | 远端发布 | 推送 `main` 并核验远端默认分支、HEAD 与树内容 | 已完成：`git ls-remote origin refs/heads/main` = 本地 HEAD = `96f910ed8b03a3eae952e26fce8935e122d2d1dd`；GitHub API 显示 `default_branch=main`、`private=false`；远端树 28 个 blob 与本地一致；已同步勾选 `P0-06` |
+| INIT-006 | 2026-12-20 | 远端发布 | 推送 `main` 并核验远端默认分支、HEAD 与树内容 | 已完成：基线提交 `96f910ed8b03a3eae952e26fce8935e122d2d1dd` 首次推送后，`refs/heads/main` = 本地 HEAD = 该提交；GitHub API 显示 `default_branch=main`、`private=false`；远端树 28 个 blob 与本地一致；后续记录提交推送后远端 `main` 与本地 HEAD 保持同步；已同步勾选 `P0-06` |
 
 ### Git 与远端验证
 
 - 远端：`origin` = `git@github.com:OthinusG/tsukiniyorisou-zh_localization.git`（公开）。初始化前经 GitHub API 确认仓库为空（无分支/提交）；SSH `git ls-remote` 返回空且退出码 0；HTTPS 方式在当前环境超时，故远端使用 SSH。
 - 基线提交：`96f910ed8b03a3eae952e26fce8935e122d2d1dd`（`Initialize localization workspace with verified baseline`，28 个文件，356,607 insertions）。
-- 推送与远端校验：`git push -u origin main` 成功（`main -> main`，已设置上游跟踪）；`git ls-remote origin refs/heads/main`、本地 `git rev-parse HEAD` 与 `git rev-parse origin/main` 均为上述提交；GitHub API 返回 `default_branch=main`、`private=false`，远端树 28 个 blob 与本地 `git ls-files` 完全一致（包含全部语料、现译参考、定位表与工程文件），无 `tmp/` 或缓存。
+- 推送与远端校验：`git push -u origin main` 成功（`main -> main`，已设置上游跟踪）；基线提交首次推送后，`git ls-remote origin refs/heads/main`、本地 `git rev-parse HEAD` 与 `origin/main` 均为基线提交 `96f910e`；GitHub API 返回 `default_branch=main`、`private=false`，远端树 28 个 blob 与本地 `git ls-files` 完全一致（包含全部语料、现译参考、定位表与工程文件），无 `tmp/` 或缓存。后续记录提交推送后，远端 `main` 与本地 `HEAD` 保持同步。
 - 行尾说明：全量输入中基线文本使用 CRLF，直接对全量文件运行 `git diff --check` 会把 CR 报为 trailing whitespace；用户输入不在初始化中改写。项目自编文档、脚本、TSV 与分析记录单独执行 `git diff --cached --check` 为 PASS。
 
 ## 2. 关键决策记录
