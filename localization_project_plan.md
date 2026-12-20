@@ -37,7 +37,7 @@
 - [x] P0-03 建立 `scripts/build_task_index.py` 与 `scripts/validate_corpus.py`，生成并校验 `tsv/task_index.tsv`（222 任务 / 29,518 条）
 - [x] P0-04 建立入口文档：`README.md`、`AGENTS.md`、`MEMORY.md`、`localization_standards.md`、`localization_modification_index.md`、本计划
 - [x] P0-05 初始化本地 Git（`main`）、配置 `origin`（SSH）并提交基线
-- [ ] P0-06 推送 `main` 到 `origin`，核验远端默认分支、HEAD 与树内容；记录证据并更新 INIT-005/INIT-006 与 `MEMORY.md`（待推送后勾选）
+- [x] P0-06 推送 `main` 到 `origin`，核验远端默认分支、HEAD 与树内容（`main` @ `96f910e`；远端默认分支 `main`、公开，28 个文件与本地一致；证据见修改索引 INIT-005/INIT-006 与 `MEMORY.md`）
 
 ## 4. 阶段 1：试点任务（`TSUKI021-S014`）
 
