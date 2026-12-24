@@ -8,7 +8,7 @@
 
 仓库地址：<https://github.com/OthinusG/tsukiniyorisou-zh_localization>
 
-当前阶段：**工程初始化完成，基线已校验并推送至远端；翻译与回填尚未开始。**
+当前阶段：**文本翻译已全部结束。**
 
 ## 范围与目标
 
